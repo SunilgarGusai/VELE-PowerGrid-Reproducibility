@@ -36,9 +36,22 @@
 
 ## Conference companion evidence
 
-The current companion manuscript is prepared for SMARTCOM 2027 and remains unpublished. Its [scientific figure gallery and reproducibility data](conference_evidence/README.md) include five manuscript-aligned figures, the original 784-event DC evidence and six-system comparison, and a source-checked figure generator. Earlier exploratory methods and releases remain archived as historical evidence rather than claims of the current paper.
+The current manuscript, *Electrically Critical Line Outages Invisible to Eccentricity-Based Spectral Screening*, is prepared for SMARTCOM 2027 and remains unpublished. Its [scientific figure gallery and evidence map](conference_evidence/README.md) contains five manuscript-aligned figures, the 784-event DC dataset, physical-circuit context, statistical replay and source-rated cut certificates.
+
+| Evidence | Verified finding |
+|---|---|
+| Six MATPOWER systems, 784 physical outages | 269 (34.3%) have zero VELE/mean-eccentricity response with positive DC redistribution |
+| Composition of the 269 nonresponse events | 22 parallel-circuit losses; 247 genuine simple-edge deletions; all connected |
+| Electrical outcomes under the DC proxy | 114 disconnections; 47 secondary surviving-load shedding events |
+| 10% inspection budget | Median expected recall 0.1053 for VELE and mean eccentricity; 0.7137 for intact branch flow |
+| Separate PGLib source-rated cases | 532 physical outages and 4 intact states; 13 positive connected certificates in stressed IEEE118 |
+| Four exact nonparallel witnesses | Necessary post-outage curtailment bounds of 60.29, 49.29, 15.10 and 13.49 MW |
 
 <p align="center"><img src="conference_evidence/figures/Fig2_Assessment_Framework.svg" width="92%" alt="Independent structural and electrical assessment pathways" /></p>
+
+<p align="center"><img src="conference_evidence/figures/Fig5_DC_Disagreement_and_Recall.svg" width="83%" alt="Nonresponse frequency and comparative DC screening across the six IEEE cases" /></p>
+
+The conference paper reports branch-contingency statistics, exact eccentricity invariance and source-rated electrical witnesses. Earlier bus-removal, progressive-attack and line-candidate experiments are preserved as historical evidence, not presented as new results of this conference manuscript.
 
 ## Why this study?
 
@@ -77,7 +90,7 @@ See [`docs/METHOD_PROTOCOL.md`](docs/METHOD_PROTOCOL.md) for the frozen computat
 
 ## Version 2 source-rated cut certification
 
-**Status:** Final public [v2.1.0-review-freeze code/data/visual snapshot](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v2.1.0-review-freeze), preserving the independently certified [Version 2.0.0 release](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v2.0.0) preserving the original source-rated numerical evidence. The historical [Version 1 frozen release](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v1.0.0-submission) remains intact.
+**Status:** Final public [v2.1.0-review-freeze code/data/visual snapshot](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v2.1.0-review-freeze), preserving the independently certified [Version 2.0.0 release](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v2.0.0) and its original source-rated numerical evidence. The historical [Version 1 frozen release](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v1.0.0-submission) remains intact.
 
 The [certified-cut reproducibility module](certified_cut_v2/README.md) uses **PGLib-OPF v23.07** source cases for IEEE57 and IEEE118 under typical and API-stressed conditions. Four source operating cases represent **two distinct topologies**, not four statistically independent networks. The source files are obtained from upstream with byte-level SHA-256 verification; physical parallel circuits and original source ratings are treated separately.
 
@@ -120,9 +133,9 @@ The dedicated [GitHub Actions replay](.github/workflows/certified-cut-v2.yml) in
 
 In the older AC candidate study, **91 of 157** positive candidate-curtailment labels came from nonconverged or time-limited IPOPT runs. Even a numerically feasible positive-curtailment solution is **an upper bound**, not proof of globally necessary curtailment. **Do not interpret historical candidate-defined AC AUROCs as validated electrical-security performance.** The Version 2 cut certification is separate and does not retroactively validate those labels.
 
-### Reviewer anonymity and public-release boundary
+### Public-release boundary
 
-The repository and its release are **author-identifying**. The anonymous journal manuscript and supplementary review copy must not disclose the repository URL unless AUT explicitly permits it. The unpublished manuscript, manuscript source, cover letter, author declarations, and private numerical audit snapshots are **not** public release assets. An independently packaged anonymous reproducibility archive is intended for reviewer access. No publication or acceptance is claimed. **After the tagged final review freeze, no further repository changes are planned until an editor/referee request or a verified material integrity defect; releases will not be replaced in place.**
+The repository contains code, benchmark evidence and scientific artwork. It is author-identifying; unpublished manuscript files, author declarations and private submission records are excluded. Historical release tags remain immutable. The conference companion directory on the live branch contains the current figure and statistical replay materials.
 
 ## Study design — historical MATPOWER/DC cohort
 
@@ -302,7 +315,7 @@ Important boundaries include:
 
 ## Release status
 
-**Current status: Version 2 source-rated reproducibility release; the Version 1 historical release remains public and unchanged.**
+**Current status: conference companion evidence on the live branch; Version 1 and Version 2 scientific releases remain unchanged.**
 
 The current source-rated evidence is frozen in release [`v2.0.0`](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v2.0.0), with the independent historical [`v1.0.0-submission`](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v1.0.0-submission) preserved. Publication metadata and a DOI can be added to `CITATION.cff` after publication without changing the frozen numerical evidence.
 
@@ -315,7 +328,7 @@ The current source-rated evidence is frozen in release [`v2.0.0`](https://github
 
 ## Citation
 
-Version 2 article details are provisional until acceptance; do not cite an unpublished article as if published. Citation metadata are provided in [`CITATION.cff`](CITATION.cff). Do not cite the prospective AUT paper as published. Use the frozen `v2.0.0` reproducibility release for the certified-cut evidence, and `v1.0.0-submission` for the historical MATPOWER/DC material.
+Version 2 article details are provisional until acceptance; do not cite an unpublished article as if published. Citation metadata are provided in [`CITATION.cff`](CITATION.cff). Do not cite the unpublished manuscript as a published proceedings article. Use the frozen `v2.0.0` reproducibility release for the certified-cut evidence, and `v1.0.0-submission` for the historical MATPOWER/DC material.
 
 ## License and third-party materials
 

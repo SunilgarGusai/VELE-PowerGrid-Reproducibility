@@ -120,6 +120,9 @@ jobs:
           print('PASS: committed MATPOWER and branch-outage evidence invariants')
           PY
 
+      - name: Replay manuscript-aligned branch statistics
+        run: python conference_evidence/verify_branch_evidence.py
+
       - name: Summary
         run: |
           echo '## Repository verification' >> "$GITHUB_STEP_SUMMARY"

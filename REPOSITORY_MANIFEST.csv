@@ -68,3 +68,12 @@ docs/assets/vele-workflow-animated.svg,visual,Historical animated dual-represent
 docs/RELEASE_NOTES_v2.1.0-review-freeze.md,release,Final code/data/visual evidence review freeze notes
 scripts/audit_final_reproducibility.py,verification,Complete reviewer-freeze scientific evidence path/link/privacy and citation audit
 .github/workflows/publish-final-review-release.yml,ci,One-time release creation after full source-rated and figure verification
+conference_evidence/figures/Fig1_Exact_Invariance.svg,visual,Conference manuscript evidence and reproducible artwork
+conference_evidence/figures/Fig2_Assessment_Framework.svg,visual,Conference manuscript evidence and reproducible artwork
+conference_evidence/figures/Fig3_Physical_Cut.svg,visual,Conference manuscript evidence and reproducible artwork
+conference_evidence/figures/Fig4_Certified_Outages.svg,visual,Conference manuscript evidence and reproducible artwork
+conference_evidence/figures/Fig5_DC_Disagreement_and_Recall.svg,visual,Conference manuscript evidence and reproducible artwork
+conference_evidence/dc_outages.csv,data,Conference manuscript evidence and reproducible artwork
+conference_evidence/dc_screening_summary.csv,data,Conference manuscript evidence and reproducible artwork
+conference_evidence/generate_figures.py,code,Conference manuscript evidence and reproducible artwork
+conference_evidence/README.md,documentation,Conference manuscript evidence and reproducible artwork

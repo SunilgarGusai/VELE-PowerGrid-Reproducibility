@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Reproducibility repository for</strong><br/>
-  <strong>Electrical Consequences Invisible to Eccentricity-Based Spectral Screening in Power-Grid Contingencies</strong>
+  <strong>Electrically Critical Line Outages Invisible to Eccentricity-Based Spectral Screening</strong>
 </p>
 
 <p align="center">
@@ -33,6 +33,12 @@
 </p>
 
 ---
+
+## Conference companion evidence
+
+The current companion manuscript is prepared for SMARTCOM 2027 and remains unpublished. Its [scientific figure gallery and reproducibility data](conference_evidence/README.md) include five manuscript-aligned figures, the original 784-event DC evidence and six-system comparison, and a source-checked figure generator. Earlier exploratory methods and releases remain archived as historical evidence rather than claims of the current paper.
+
+<p align="center"><img src="conference_evidence/figures/Fig2_Assessment_Framework.svg" width="92%" alt="Independent structural and electrical assessment pathways" /></p>
 
 ## Why this study?
 
@@ -71,7 +77,7 @@ See [`docs/METHOD_PROTOCOL.md`](docs/METHOD_PROTOCOL.md) for the frozen computat
 
 ## Version 2 source-rated cut certification
 
-**Status:** Final public [v2.1.0-review-freeze code/data/visual snapshot](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v2.1.0-review-freeze), preserving the independently certified [Version 2.0.0 release](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v2.0.0) supporting an AUT journal manuscript in preparation. The historical [Version 1 frozen release](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v1.0.0-submission) remains intact.
+**Status:** Final public [v2.1.0-review-freeze code/data/visual snapshot](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v2.1.0-review-freeze), preserving the independently certified [Version 2.0.0 release](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v2.0.0) preserving the original source-rated numerical evidence. The historical [Version 1 frozen release](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v1.0.0-submission) remains intact.
 
 The [certified-cut reproducibility module](certified_cut_v2/README.md) uses **PGLib-OPF v23.07** source cases for IEEE57 and IEEE118 under typical and API-stressed conditions. Four source operating cases represent **two distinct topologies**, not four statistically independent networks. The source files are obtained from upstream with byte-level SHA-256 verification; physical parallel circuits and original source ratings are treated separately.
 

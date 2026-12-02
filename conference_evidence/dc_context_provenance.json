@@ -1,0 +1,17 @@
+{
+  "description": "Selected original historical MATPOWER physical-branch output fields. Join by case and branch_id; no re-estimated power flows.",
+  "source_archive_sha256": "24c84eaecadbf0a99e2b4f68971ee03de56349005c6d92db7f93d89925db9d67",
+  "rows": 784,
+  "fields": [
+    "case",
+    "branch_id",
+    "fbus",
+    "tbus",
+    "parallel_multiplicity",
+    "structural_edge_removed",
+    "residual_disconnection",
+    "unserved_surviving_load_MW",
+    "overload_count_rateA",
+    "max_rateA_loading_pu"
+  ]
+}

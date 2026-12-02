@@ -77,3 +77,6 @@ conference_evidence/dc_outages.csv,data,Conference manuscript evidence and repro
 conference_evidence/dc_screening_summary.csv,data,Conference manuscript evidence and reproducible artwork
 conference_evidence/generate_figures.py,code,Conference manuscript evidence and reproducible artwork
 conference_evidence/README.md,documentation,Conference manuscript evidence and reproducible artwork
+conference_evidence/dc_outage_context.csv,data,Conference physical-branch context and statistical replay
+conference_evidence/dc_context_provenance.json,provenance,Conference physical-branch context and statistical replay
+conference_evidence/verify_branch_evidence.py,verification,Conference physical-branch context and statistical replay

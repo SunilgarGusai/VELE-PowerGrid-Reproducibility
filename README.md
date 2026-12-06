@@ -36,7 +36,7 @@
 
 ## Conference companion evidence
 
-The current manuscript, *Electrically Critical Line Outages Invisible to Eccentricity-Based Spectral Screening*, is prepared for SMARTCOM 2027 and remains unpublished. Its [scientific figure gallery and evidence map](conference_evidence/README.md) contains five manuscript-aligned figures, the 784-event DC dataset, physical-circuit context, statistical replay and source-rated cut certificates.
+The current ten-page manuscript, *Spectral Blind Spots in Power Grids: Eccentricity Invariance and Certified Electrical Consequences*, is prepared for APME 2026, Track 2 (Computational and Applied Mathematics), and remains unpublished. Its [scientific figure gallery and evidence map](conference_evidence/README.md) includes the three figures retained in the compact paper, two additional supporting figures, the 784-event DC dataset, physical-circuit context, statistical replay and source-rated cut certificates. The earlier longer SMARTCOM and journal-oriented drafts are historical versions; the venue choice does not change the research evidence.
 
 | Evidence | Verified finding |
 |---|---|

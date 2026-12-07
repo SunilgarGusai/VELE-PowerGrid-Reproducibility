@@ -319,7 +319,17 @@ Important boundaries include:
 
 The current source-rated evidence is frozen in release [`v2.0.0`](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v2.0.0), with the independent historical [`v1.0.0-submission`](https://github.com/SunilgarGusai/VELE-PowerGrid-Reproducibility/releases/tag/v1.0.0-submission) preserved. Publication metadata and a DOI can be added to `CITATION.cff` after publication without changing the frozen numerical evidence.
 
-## Authors
+## Current conference manuscript authors
+
+**Spectral Blind Spots in Power Grids: Eccentricity Invariance and Certified Electrical Consequences** — prepared for APME 2026 (unpublished manuscript).
+
+1. **Sunilgar L. Gusai** — corresponding author
+2. **Manoharsinh R. Jadeja**
+3. **Vinodray J. Kaneria**
+
+The historical frozen reproducibility package retains its original software-release attribution below. See CITATION.cff for the separate preferred manuscript citation.
+
+## Historical software-release authors
 
 - **Sunilgar L. Gusai** — corresponding author, Faculty of Computer Applications, Marwadi University  
   ORCID: [0009-0004-0739-4812](https://orcid.org/0009-0004-0739-4812)

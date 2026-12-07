@@ -4,6 +4,12 @@ Companion evidence for **Spectral Blind Spots in Power Grids: Eccentricity Invar
 
 The original MATPOWER and PGLib cohorts remain distinct. In the former, 269 of 784 physical branch outages show positive DC redistribution with unchanged VELE and mean eccentricity (numerical threshold 1e-12). In the latter, 532 single-circuit outages and four intact states are evaluated separately; 13 connected stressed IEEE118 outages have positive necessary capacity-cut lower bounds and four preserve every labeled eccentricity despite removing a genuine simple-graph edge. Positive bounds certify a necessary post-outage consequence under source-rated assumptions; zero bounds do not certify AC feasibility. No AC optimality, exact incremental shortfall, or outage probability is asserted.
 
+## Manuscript authors
+
+1. **Sunilgar L. Gusai** — corresponding author
+2. **Manoharsinh R. Jadeja**
+3. **Vinodray J. Kaneria**
+
 ## Manuscript-aligned evidence
 
 | Analysis | Verified value |

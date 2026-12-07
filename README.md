@@ -327,7 +327,7 @@ The current source-rated evidence is frozen in release [`v2.0.0`](https://github
 2. **Manoharsinh R. Jadeja**
 3. **Vinodray J. Kaneria**
 
-The historical frozen reproducibility package retains its original software-release attribution below. See CITATION.cff for the separate preferred manuscript citation.
+The historical frozen reproducibility package retains its original software-release attribution below. The conference manuscript authors are listed above and in [conference evidence](conference_evidence/README.md); CITATION.cff remains dedicated to the frozen software release.
 
 ## Historical software-release authors
 
